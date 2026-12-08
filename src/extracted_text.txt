@@ -1,0 +1,1132 @@
+
+--- Page 1 ---
+–Python is an interpreted, high-level, general-purpose programming language 
+When we say interpreted, we mean that unlike other programming languages it doesn’t 
+need to compile and run manually it just runs automatically and the execution is done 
+line by line 
+High level language means it can be understood easily to humans  
+General purpose means we can use python in many streams like full stack, game 
+development, cyber security, ai/ml… 
+Python is strictly case sensitive  
+FEATURES OF PYTHON: 
+- simple syntax 
+- platform independent: can run on mac/linux/windows 
+-Open source: free to install and use 
+-large built-in modules: many modules are available which can be imported and used  
+APPLICATIONS: 
+-software development 
+-robotics 
+-AI, ML 
+-Game Development 
+-Cyber Security …. 
+RUNNING OUR CODE: 
+-command prompt: py filename 
+-IDE(integrated development kit): vscode 
+print() is a built-in function used to display something on the screen/terminal 
+HOW THE PYTHON EXCUTES CODE: 
+Source code(.py) -> byte code -> output  
+All the above steps happen in single step in python  
+Source code(.py): the file which contains the python code 
+byte code: contains binary values so that computer can understand 
+ 
+
+--- Page 2 ---
+ 
+ 
+ 
+ 
+ 
+
+--- Page 3 ---
+ 
+
+--- Page 4 ---
+ 
+ 
+ 
+ 
+
+--- Page 5 ---
+Source code(.py) -> byte code: this conversion is called as compilation which is done by 
+compiler. 
+byte code -> output: interpreter executes the lines one by one. 
+A compiler translates the entire source code into machine code all at once before 
+running the program, while an interpreter translates and executes the code one line at a 
+time as the program runs 
+whenever we download/install something it is stored in our harddisk/ssd and when we 
+open that file again it will be loaded into the RAM 
+COMPUTER HARDWARE: processor, harddisk, ram, gpu, motherboard, rom 
+Variable: it is a name we use to point to a value/object  
+In python everything is an object 
+Let’s now see how a var and its associated value is stored in python: 
+Name = “Ashmitha” 
+Print(name) 
+Now the file is loaded into the ram 
+When you run the file stack and heap are loaded into the RAM too 
+Stack holds the variable name whereas heap stores the value associated with the 
+variable along with an assigned unique address which is also shared with the stack so 
+that when a variable is called it looks for the id it has to get the value 
+TYPES OF ASSIGNMENT: 
+Assignment: a=5 
+Re – assignment: a=5 
+a=7 
+Multi – assignment: a,b.c=12,5,6 
+a=b=c = “pass” 
+REFERENCE COUNT: In RAM reference count means how many variables are referring 
+to an object. 
+Num1 = 10 
+Num2 = 10 
+Num3 = 10 
+
+--- Page 6 ---
+Reference count of object 10 is 3. 
+DATATYPES: 
+data types categorize the type of value a variable hold, which dictates what operations 
+can be performed on it. 
+Datatypes are used to know the nature of an object since every value in python are 
+objects there are no primitive and non-primitive datatypes in python. 
+In python datatypes are decided based on the similarities of the object. 
+NUMERICAL DT: integer, float, complex 
+TEXTUAL DT: string (comes under sequential dt too) 
+SEQUENTIAL DT: an object which has multiple elements in it is a sequence 
+list, tuple, string 
+list and tuple can hold any type of data 
+MAPPING DT: dictionary 
+SET DT: set, frozen set 
+set only stores immutable / non changeable elements in it 
+to create an empty set: set1 = set() 
+sets, dictionary are not sequential datatypes as they built on hash tables for faster 
+lookup instead of indexing. Hash tables scatter elements based on their hash values 
+unlike indexing which store the elements continuously. As the set, dictionary doesn’t 
+allow duplicate values look up is fast 
+NONE DT: none  
+BOOL DT: True, False 
+ID (): used to know the unique id/ address of an object. 
+OBJECT: anything with an id, value and type is called an object. 
+Eg: cmplx1 = 5-4j 
+Print(cmplx1) #5-4j (value) 
+Print(type(cmplx1)) #complex (type) 
+Print(id(cmplx1)) #1265020388816 (id) 
+It satisfies all three (id, value, type) so cmplx1 is an object. 
+
+--- Page 7 ---
+In python even print is an object cause it satisfies the three conditions so we say 
+everything is an object in python. 
+MUTABLE/ IMMUTABLE OBJECTS: 
+If the id of an object doesn’t change after modifications then they are mutable / 
+changeable objects. 
+Eg: list, set and dictionary 
+List1 = [1,2] 
+Print(id(list1)) #1265020388567 
+List1+= [3,4]  
+Print(id(list1)) #1265020388567 
+Here the id’s didn’t change even after altering the value 
+If the id of an object changes after you edit the object then they are immutable / non 
+changeable objects 
+Eg: int, float, complex, string, tuple, frozen set, bool, none 
+Str1 = “abc” 
+Print(id(str1)) #6502012388678 
+Str1+= “d” 
+Print(id(str1)) #1265020388890 
+Here the ids changed after modifications. 
+NOTE: for all other datatypes the += operand is supported but with dict, set we use pipe 
+‘|’ instead of +  
+Eg: set1 = {1,2} 
+Set1 |= {3,4} 
+TYPE CONVERSION AND TYPE CASTING: 
+THE automatic conversion of a datatype done by python is type conversion  
+If the datatype is changed manually by the programmer then it is type casting done 
+using built-in functions  
+Int(), float(), bool(), list(), tuple(), set(), dict()  
+Bool casting: any value is true and zero value are false 
+
+--- Page 8 ---
+Falsy values include 0, 0.0, ‘’, {}, () 
+RANGE() and LEN(): 
+Range(): used to generate numbers  
+range(start, stop, step) 
+by using range step, we can generate odd, even and multiples too 
+the step option is completely optional 
+if step is a positive number then the number increases forward 
+if step is a negative number then the number decrements  
+if you give [30,0,2] it returns an empty list [] 
+len(): counts the number of sequences, even a space is counted  
+we can combine both len and range together len(list(range())) 
+STRING CONCATENATION AND REPLICATION: 
+String concat is used to join two strings with + operator, it generates output without any 
+space  
+String replication is printing a string multiple times using * operator 
+Eg: print (“name” *3) # name name name 
+This is used to create separators (in real time it is used for: like borders) 
+OPERATORS: 
+It is a symbol which is used to perform some operations or actions between one or 
+more than one objects 
+TYPES OF OPERATORS: 
+1) Arithmetic operators: these are used to perform mathematical operations on the 
+objects 
+Eg: +, -, *, /, //, %, ** 
+/: gives decimal values after performing division 
+//: truncates the decimal values after division (returns only integer) 
+Eg: / gives 2.90868, while // gives just 2 
+Both operators give quotient after division 
+While %(modulus) returns remainder after division 
+
+--- Page 9 ---
+** is power operator used to calculate power of a number 
+For squares - 2, for cubes – 3, for square_root – 0.5 
+4**2 = 16, 4**3 = 64, 4**0.5 = 2.0 
+2) Assignment operators: these are used to assign and to also perform some 
+operations, assigns values to same variables  
+Eg: = 
+Augmented operators: these are used to update an existing object with a new object 
+Eg: +=, -=, *=, /=, //=, %=, **= 
+3) Comparison operators / Relational operators: these are used to compare values of 
+two objects. 
+Output of comparison operators is always true or false 
+Eg: ==, <=, >=, >, <,!=  
+==: compares values of 2 objects 
+!=: used to check whether values of two objects are not same or same  
+>: checks whether the first object is greater than the second object 
+<: checks whether the first object is smaller than the second object 
+Strings can also be compared based on their ascii values which can get by ord() 
+It checks first char of one str with another str char and compares values if they are 
+equal then it moves to another char until the end of characters or until a value greater 
+than or less than is found. 
+4)Logical Operators: used to combine two conditions or to reverse the result of a 
+condition   
+Eg: AND, OR, NOT 
+AND checks both variables and then prints the value 
+OR checks first var if its true then it won’t even check the other variable 
+           And        or  
+T T    true      true 
+F F   false     false  
+T F   false     true 
+
+--- Page 10 ---
+F T   false     true 
+For “and” both conditions must be true but for “or” at least one condition must be true 
+5) Identity Operators: it checks the identity of the 2 variables  
+Is: checks both the identities and if are same then it prints true otherwise false 
+5 and 5.0 are both different unlike == which prints True 
+Eg: a = 5 
+b = 5 
+print(id(a)) #140708686484728 
+print(id(b)) #140708686484728 
+eg2: a = 5 
+b = 5.0 
+print(id(a)) #140708686484728 
+print(id(b)) # 1589493871536 
+print (a is b) # False 
+print(a==b) #True 
+Is Not: it checks the memory address if the address is different it prints the True else 
+False (opposite of is) 
+6) Membership Operators: checks if a particular value is in a group 
+IN (present inside group): if a value is in an object then it prints True else False 
+NOT IN (present outside group): if a value is present it prints False else True 
+The membership operator works perfectly with just strings as it only checks partial 
+values in strings even a partial val is found sequentially then it gives True but it doesn’t 
+work that way with lists, sets, dict, tuples and range as it checks the value completely 
+and if the value matches but has even more data then it gives false and throws an error 
+for integers 
+Lists, Tuples, Sets (Full Item): They check if the exact item exists as a single, complete 
+element at that level. They do not look inside nested items unless explicitly told to. 
+Dictionaries (Full Key): They look for a complete, exact match against the keys only. 
+Ranges (Full Number): They mathematically calculate if that exact integer lands on one 
+of the generated steps. 
+
+--- Page 11 ---
+Integers & Scalars (Error): They cannot be searched at all. Python throws a TypeError 
+immediately because they do not have an internal structure or any items to compare 
+against. 
+7) Bitwise operators: work on objects at the level of bits 
+This operator works on bits rather than integers or strings 
+Bitwise and (&): performs logical and operations (1 if both values are 1 else 0)  on given 
+numbers then returns the output 
+Bitwise or (|): performs logical or operations  
+Print (7|2): 
+7   =  0111 
+2 =    0010 
+Res = 0111 
+Finding Even and Odd Numbers 
+You can check if a number is even or odd using the bitwise AND (&) operator. Look at the 
+last bit (the least significant bit) of any binary number. 
+• 
+All even numbers end with a binary 0. 
+• 
+All odd numbers end with a binary 1. 
+When you perform a bitwise AND between any number (n1) and 1 (n&1), it clears all 
+other bits and leaves only that last bit. 
+• 
+Even check: If (n& 1 == 0), the number is even. 
+• 
+Odd check: If (n& 1 == 1), the number is odd. 
+Bitwise xor (^): when the bits are different it gives 1 if the bits are same it gives 0 
+Print(4 ^5):  
+0100 = 4 
+0101 = 5 
+0001 = 1 
+NOTE: Whenever a number is ^ed with itself the result is always zero 
+Eg: 6= 0110 ^ 6 = 0110 =>0000 
+Any number ^ed with 0 results that number 
+
+--- Page 12 ---
+Eg: 6 = 0110 ^ 0 = 0000 => 0110 
+Bitwise negation(~): the negation bitwise operator perform in this way: 
+(~5): 
+as 5 is a positive number its going to convert it to negative value by changing all the bits 
+in it 
++5 = 0101 then  
+-5 = -1010 which is 6  
+formula for negation: -(number +1) 
+=> 5 => -(5+1) = -6 
+to do it in manual way convert the given number into 2's complementary (1's comp + 1)  
+1011 
+0100 
+   1 
+   0100 
+Bitwise leftshift (<<):  number << n => number*2**n 
+Eg: 5<<2 => 5*2**2 = 20 
+Eg: 7<<3 => 7*2**3 = 56 
+Bitwise rightshift (>>): number >>n => number/2**n 
+Only int will be returned with rounded value no float values  
+Eg: 5>>2 => 5/2**2 => 5/4 =1 
+8) Walrus Operator:  
+WALRUS OPERATOR(:=) 
+using walrus assigning and declaring operation can be done in same single line 
+eg: print (name:= "Ashmitha") 
+usually we do  
+name = "Ashmitha" 
+print(name) 
+its used in lamda and list comprehensions widely 
+
+--- Page 13 ---
+OPERATOR PRECEDENCE AND ASSOCIATIVITY: 
+When u have more than 1 operator in an expression then operator precedence decides 
+which operation should perform first 
+HOW?? 
+For mathematical operations op pre uses BODMAS (brackets, order/exponents, 
+division, mul, add, sub) rule 
+Associativity is when the operators with same precedence occur more than once in a 
+program then associativity decides whether the expression should be evaluated from 
+left to right or right to left 
+Generally executions flow goes from left to right but with, assigning and powers it goes 
+from right to left 
+Eg: a=b=c=d=10 
+10 is assigned to D then  c =d ,… 
+2**3**2 → first 3**2= 9 then 2**9 → 512 
+Eg: (interview question:) 
+A = 10 
+B = 20 
+a, b=b, a 
+Here the execution flow is right to left 
+The working flow is b, a values i.e 20,10 are stored in a tuple as (20,10) 
+Hence a, b =(20,10) here tuple un packing is done hence a becomes 20 and b becomes 
+10   
+INPUT(): a function used to pass values to a program during the execution 
+Default values entered using input are string  
+CONDITIONAL STATEMENTS: 
+These are used to make decisions in our program based on a condition 
+Keywords are the words in the python with a definite meaning 
+Keywords in here are if, else, elif 
+If can be written without else 
+Elif (else if): used when there are multiple conditions to check 
+
+--- Page 14 ---
+If multiple if conditions are used then even after a matched query it still looks for other if 
+conditions and prints all the results not just one. 
+# def palindrome(str1): 
+#     s1 = "" 
+#     for char in str1: 
+#         if (ord(char)>=97 and ord(char)<=122): 
+#             s1+=char 
+#         elif (ord(char)>=65 and ord(char)<=90): 
+#             s1+= chr(ord(char)+32) 
+#     s2 = "" 
+#     for char in s1[::-1]: 
+#         s2+=char 
+#     print(s1==s2) 
+#     print(s1) 
+#     print(s2) 
+# str1 = "A man, a plan, a canal: Panama" 
+# palindrome(str1) 
+ 
+# def longest_word(sentence): 
+#     s1 = "" 
+#     max_len = 0 
+#     for char in sentence.split(): 
+#         l = len(char) 
+#         if l>max_len: 
+#             s1 = char 
+#          max_len = l 
+#     print(s1) 
+# sentence = "I love python and sqllll" 
+
+--- Page 15 ---
+# longest_word(sentence) 
+Missing number: 
+nums = [1,2,3,4,5,6,8,9] 
+l = len(nums) 
+og_sum = 0 
+cur_sum = 0 
+for num in nums: 
+    cur_sum+=num 
+for i in range(l+2): 
+    og_sum+=i 
+print(og_sum-cur_sum) 
+ 
+NESTED COND STATEMENTS: 
+If we want to check the second condition only when first condition is true. 
+Syntax: 
+If condition1: 
+If cond2: 
+#code 
+Else: 
+#code 
+Else: 
+#code 
+Ternary Operator:  
+These are the simple one line if else statements that can be done in single line used for 
+simple operations 
+Syntax: ‘value1’ if condition else ‘value2’ 
+Eg: print("even" if num%2==0 else "odd") 
+Using walrus: print (num:= 8, "even" if num%2==0 else "odd") 
+
+--- Page 16 ---
+Nested Ternary Operator:  
+Syntax: ‘value1’ if condition else ‘value2’ if cond2 else ‘value3’ 
+Eg: print(num1 if num1>num2 and num1>num3 else num2 if num2>num3 else num3) 
+PACKING AND UNPACKING:  
+When multiple values are passed to a single variable python automatically packs them 
+into a single tuple it is done by default also called as tuple packing 
+Eg: num = 10,20,30 
+ 
+Print(num) # (10,20,30) 
+Using multiple variables to access individual elements in a sequence 
+Eg: num1,num2,num3 = num 
+print(num2) #20 
+variable length arguments:  
+INDEXING AND SLICING: 
+Index number: these are the numbers assigned to an element in an ordered sequence 
+by python during execution 
+Name = “Ashmitha” 
+                   01234567 
+Python allows zero based indexing as the index value starts from 0 and upto n-1 
+Negative indexing starts from -1 and ends upto -n  
+If a sequence has n elements then the last number has the n-1 index number 
+Python supports both positive and negative indexing in a single query 
+Indexing: accessing individual element in an ordered sequence  
+Can be done in strings, lists, range and tuple 
+Slicing: accessing a part of sequence using index number 
+Syntax: sequence[startval:stopval:step] 
+Like range function the stop value is excluded and the step jumps to given value 
+For integer values slicing is not possible  
+
+--- Page 17 ---
+biodata = ['ashmitha reddy','btech in CSE', 'Nizamabad', 503185,['Python', 'SQL', 'HTML', 
+'CSS']] 
+print(biodata[0][0:9]) 
+print(biodata[1][9:]) 
+print(biodata[3]) 
+print(biodata[4][1][0:1]) 
+Omitted Values: these are the default values taken when no value is given 
+if a function returns none after applying functions, then don’t store them in any variable 
+as the function sorts itself in place so don’t store them in var 
+eg: n1 = [4,5,2,3,1] 
+n1.sort() 
+print(n1) #[1,2,3,4,5] 
+LOOPS IN PYTHON: 
+Repetition of certain number of steps/statements again and again until a certain 
+condition is met is called as a loop 
+1.FOR: it takes a sequence and runs a loop as many times as the number of elements 
+present in a sequence 
+Mostly used when how many times to run is known 
+Syntax: for var in sequence: 
+ 
+ 
+ 
+Code 
+Even an empty string without space if separated by coma Is still a value 
+2.While: it takes a condition and loops as long as the given condition is true 
+ 
+While condition: 
+ 
+ 
+Block of code 
+LOOP CONTROL STATEMENTS: 
+Statements that decide when and how a loop should end or execute are called loop 
+control statements. 
+EG: break, continue, pass 
+A Break, end/breaks the loop in between when a condition is met  
+
+--- Page 18 ---
+When using a while loop with continue the incrementation of index will also be skipped 
+as in a loop when a cond is met then after seeing the continue the loop goes up and 
+nothing after the condition down is executed so incrementation must be done once 
+before the continue statement 
+Pass is a place holder and used when we don’t know what to define. 
+Pass can be used in if, loop, class and functions too 
+LOOP WITH ELSE: 
+When the loop ends naturally after iterating till last values then else block is executed, 
+If a condition matches and the loop ends in between because of a break statement then 
+else block won’t be executed 
+TASK: 
+PRINT ALL NUMBERS WITHIN THE LIMIT AND SKIP THE GIVEN NUMBER USING WHILE 
+LOOP 
+SKIP ALL NEGATIVE NUMBERS AND PRINT ONLY POSITIVE NUMBERS 
+NESTED LOOPS: 
+In nested loops we define a loop inside another loop. 
+In python cross nested loops are possible like, ‘while’ in ‘for’ or ‘for’ loop in ‘while’ loop 
+A loop goes on forever until all iterations complete or when some break is used  
+NOTE: for every one iteration of outer loop inner loop completes all its iterations 
+Nested while:  
+While loop inside another while loop 
+I = num 
+While condition: 
+           J = num 
+           While condition: 
+                        J+=1 
+                         Code 
+ 
+          I+=1 
+ 
+
+--- Page 19 ---
+FUNCTIONS: 
+It is a block of code written to perform a certain task which is executed when we call it. 
+Lines of code which is with the same number of spaces in front of them forms a block of 
+code  
+Function name must start with lower case as we start upper case letters for classes 
+Every function has three parts: 
+1. Declaration- defining a function  
+2. Definition- piece of code written inside the function 
+3. Function calling- calling the function so it can write something(executing) 
+Syntax: 
+ 
+Def function_name(parameter): 
+ 
+ 
+#block of code 
+ 
+Function call(argument) 
+Def nameprinter(): #declaration 
+ 
+Print(“Venkat”) #defination 
+Nameprinter() #function calling 
+Parameter: it is the var we pass into a function during function declaration 
+Argument: It is the value/object we pass to the parameter during function call. 
+A print doesn’t store the output it just displays the output to console so when u come 
+out of a function the value is no more accessible, when print is used it doesn’t come out 
+of the function it still goes out to next line. A print statement can be used anywhere not 
+just in a function. In contrast, a return holds the function outcome and can be used and 
+accessed outside the function, when a return is used it comes out of the function not 
+seeing what is next in line and can only be used in a function. 
+Why to use parameters when we already have input function? (interview) 
+If we use input function the user have to pass the input to the function which is not 
+always needed. 
+Using parameter I can use output of some operation or output of another function can 
+be used as input to this function.  
+The arguments are passed in the order of the parameters. 
+
+--- Page 20 ---
+A function can only have one return statement because whenever the python execution 
+encounters the returns statement it gets out of the function and whatever present after 
+the return statement will be ignored. 
+If a function use print statement then no need to use print again just call the function 
+name and pass the arguments needed if you try to print the function again along with 
+the output None will also be displayed. 
+The print is needed only if we use return in the function. 
+Eg: def sum_of2(a,b): 
+ 
+return a+b #func takes this output and will be out of func 
+ 
+Return a,b  #ignored 
+ 
+Print (“this is to test whether more than 1 return works”) #ignored. 
+You can have multiple return statements but only one return will be executed based on 
+the conditions provided. 
+EG: Def even_odd(num): 
+If num%2==0: 
+ 
+Return ‘Even’ 
+Else: 
+ 
+Return ‘Odd’ 
+Eg: To return multiple values using return statement: 
+Def sum_checker(a,b): 
+ 
+If a+b==10: 
+ 
+ 
+Return a,b 
+ 
+Return “their sum is not equal to 10” 
+If a,b = 4,6 then result is (4,6) 
+TECHNICAL INTERVIEW: 
+-> dict1= {1: ‘loka’, 1.0: ‘Ashmitha’, ‘1’: ‘Reddy’} 
+Print(dict1[1])  
+The above returns Ashmitha as the values 1, 1.0 are same and py brings the last/ most 
+recent values as Ashmitha is last value it will be returned. 
+-> The result is displayed in a tuple if multiple values are separated by comma  
+
+--- Page 21 ---
+-> when default arg is used: normal parameter first then default parameter 
+TYPES OF ARGUMENTS: 
+1.POSITIONAL ARGUMENTS:  
+Here the arguments are passed based on the position of parameters in the function. 
+2.DEFAULT ARGUMENTS: 
+These are the arguments that will be passed when no arguments are passed when 
+calling the function. 
+If the arguments are passed then default arguments won’t be taken the values entered 
+in arguments will be taken. 
+We pass the default arguments near the parameters when defining a function 
+If there are two parameters, and default values have been passed and while calling you 
+only pass one argument so the function takes the first argument the user has passed 
+and the other argument will be taken from default. 
+We can’t pass the parameter without a default parameter when a leading parameter has 
+argument. 
+Default parameters should always be followed by normal parameters 
+Def (name, prof= “professor”)  
+This works, as normal parameter first then default parameter 
+Def (name = “ram”, prof) this gives syntax error 
+-> Default first normal next gives errors 
+3.KEYWORD ARGUMENTS: 
+Here we don’t have to worry about order of the positions of the parameters while 
+providing arguments to them. 
+we provide the arguments in different order then we also specify parameter name along 
+with arguments at the time of calling.  
+Eg: def details(name,course,mode):   
+    return (f"student name is {name} taking course {course} in {mode} mode") 
+print(details(course="DS", name= "Ashmitha", mode="Offline")) 
+4.VARIABLE LENGTH [positional] ARGUMENTS: 
+
+--- Page 22 ---
+Here we can pass different number of arguments for a parameter in each different 
+function call. 
+We use variable len arg when we need to provide different num of arguments for each 
+function call or when we don’t know how many exact values to pass  
+Eg: def prod_num(*nums): 
+    total = 1 
+    for num in nums: 
+        total*=num 
+    return total 
+print(prod_num(12,5,2)) 
+here the parameter is just one with * in it, it takes 0 to n number of arguments. 
+• 
+*args collects extra positional arguments into a tuple. 
+• 
+**kwargs collects extra keyword (named) arguments into a dictionary. 
+ 
+5.VARIABLE LENGTH KEYWORD ARGUMENTS: 
+Here we are passing multiple arguments to one parameter  
+** near function definition parameter is for variable length keyword arguments 
+The parameter given as **para_nm works like a dictionary. 
+The sub parameters are accessed as key, value pairs 
+Eg: wap to calculate net pay of an emp: 
+def empsal(**sal): 
+      netpay = 0 
+      for pay in sal: 
+           netpay+=sal[pay] 
+      return netpay 
+print(empsal(bassal = 25000, incentives = 2500, bonus = 3000)) 
+here sal is treated as dict, hence the sub parameters are treated as key, vals 
+ 
+ 
+
+--- Page 23 ---
+SCOPES: 
+It is the region in which an object is available and can be accessed. 
+TYPES OF SCOPES: 
+1. LOCAL SCOPE 
+2. ENCLOSING SCOPE 
+3. GLOBAL SCOPE 
+4. BUILT IN SCOPE 
+LOCAL SCOPE: here the objects are available only inside a function. 
+The objects created inside function are destroyed when the function is completed. 
+ENCLOSING SCOPE (non local):  here we will be writing nested functions (function 
+within a function). 
+Here objects of outer function will be available inside the inner function but objects 
+inside inner function are not available to outer function and to other parts of the 
+program. 
+Here the variables defined in outer function has the scope of enclosing i.e, these are 
+available for its inner functions but not available outside the outer function. 
+By default, whatever changes we make to enclosing var inside the inner function stays 
+only inside the inner function, when we get outside the inner function it’s value will be 
+the one we defined in outer function. 
+If we want we can make that changes permanent using nonlocal keyword. 
+-> NONLOCAL KEYWORD: using non local key the changes made inside an inner func to 
+an enclosing var will affect the enclosing var permanently.  
+GLOBAL SCOPE: Here the variables are declared outside of all the functions and are 
+available in all functions of that program. 
+BUILT IN SCOPE: It is only for theoretical existence. 
+This is the scope of the objects that are already available in python and these are 
+available throughout the program i.e, inside and outside the functions 
+Like input(), print() which are available inside and outside the function which are 
+declared by python. 
+LEGB: this is the order python checks when an object / variable is encountered 
+L: local, E: enclosing, G: global, B: built in 
+
+--- Page 24 ---
+BUILTIN FUNCTIONS: These are already provided inside the python and we can use 
+them by simply calling them  
+Eg: print(), input(), len(), range() 
+Ord (): ordinal function is used to know the ASCII value of a char 
+ASCII is an encoding format used to assign a numeric value to a char so that a computer 
+can understand those characters. 
+ASCII stands for American standard Code for Information Exchange 
+Chr (): character function is used to return the character when ascii value is passed. 
+Enumerate (): it is used to assign index numbers to every number in a sequence. 
+By default the index numbers starts from 0 
+We can change that default numbering explicitely by start = number or just by passing 
+enumerate(list,num) 
+ZIP (): this is used to combine more than one sequences value to value 
+METHODS: these are the functions that belong to a certain object 
+Objects can be of nay datatypes like string objects, list objects, tuple objects, dict 
+objects and set objects. 
+Types of methods: 
+Built in methods: these are already defined by python we just call them along with the 
+specific object using a dot ‘.’ Operator 
+Syntax: object.method() 
+User defined methods: defined and used in classes  
+METHODS OF STRING OBJECTS: 
+Functions that belong to string objects are string methods 
+String methods are used to manipulate a string  
+Upper(): Lower(): 
+Title(): capitalizes the first char of each word in a sentence  
+Capitalize(): capitalizes only first char of first word  
+Swapcase(): converts the lower case char to upper case and vice versa 
+Replace (oldchar, newchar): replaces a word with another word in a sentence 
+
+--- Page 25 ---
+Eg: str4 = "hi how are you, hi im fine" 
+print(str4.replace('hi','hello')) # hello how are you, hello im fine 
+find(‘char’): it is used to return the index of first occurrence of an element in a 
+sequence. 
+Returns -1 if the character is not found 
+Treats upper case and lowercase char differently. 
+Split(): it breaks a string into list of elements separated at the character we mentioned 
+Eg/: str1 = 'python-ai-ml-genai-dl-llm' 
+print(str1.split('-')) # ['python', 'ai', 'ml', 'genai', 'dl', 'llm'] 
+if nothing is passed into the split() then by default it splits the string based on space 
+in split we split the string then convert into list 
+in contrast, join takes list and then gives a string as output 
+join(): joins a list into a string based on a character 
+eg: fruits = ['apple', 'banana', 'grapes', 'guava', 'custard apple'] 
+print(' '.join(fruits)) # apple banana grapes guava custard apple 
+LIST METHODS: these methods belongs to list objects and are used to manipulate 
+those list objects 
+  Adding Elements 
+• 
+append(element): Adds a single element to the very end of the list. 
+• 
+extend(iterable): Appends all items from an iterable (like another list, tuple, or 
+string) to the end of the current list. 
+• 
+insert(index, element): Inserts a single element at a specified position.  
+  Removing Elements 
+• 
+pop([index]): Removes and returns the element at the given index. If no index is 
+specified, it removes and returns the last item in the list.  
+• 
+remove(element): Removes the first occurrence of a specific value from the list. 
+Raises a ValueError if the item is not found.  
+• 
+clear(): Removes all elements from the list, leaving it completely empty.  
+  Searching & Information 
+
+--- Page 26 ---
+• 
+index(element, [start], [end]): Returns the index of the first occurrence of an 
+item. 
+• 
+count(element): Returns the count of a specified value in the list.  
+  Sorting & Reordering 
+• 
+sort(key=None, reverse=False): Sorts the list in place. 
+• 
+reverse(): Reverses the list elements in place. 
+  Copying 
+• 
+copy(): Returns a shallow copy of the list 
+ 
+TUPLE METHODS: 
+Since tuple is immutable we cannot perform any manipulations on it. So the tuple 
+methods are very limited. 
+Count (): it is used to count number of occurrences of an element in a tuple. 
+Index (): it returns the index number of first occurrence of a value in a tuple. 
+If a value is not present in returns a value error not -1 
+SET METHODS: 
+Add (): it is used to add an element in a random position of a set as set is unordered. 
+Update (): it is used to add multiple elements to a set at once. 
+The multiple elements must be wrapped in a sequence 
+acts like extend in a list 
+ 
+eg: set1 = {'a','b','c','d'} 
+set1.update([1,2,3,4]) # {1, 2, 3, 'c', 4, 'd', 'a', 'b'} 
+remove (): it is used to remove an element from a set. 
+it raises a key error if a value passed is not present in the set 
+discard (): works same like remove except it doesn’t raises a key error if the element is 
+not In the list literally does nothing safe to use than remove. 
+Eg: set1 = {'a','b','c','d'} 
+set1.discard('e') 
+set1.discard('d') 
+
+--- Page 27 ---
+output: {'b', 'a', 'c'} 
+copy(): creates a duplicate copy of a set 
+two copies remain seperate after been created. 
+Set operations: 
+Union: it combines two sets and returns a single set without any duplicates 
+Eg: print(set1.union(set2)) 
+Intersection: returns the common elements between two sets 
+Difference(): returns the unique elements of first set or removes the common elements 
+between two sets 
+Eg: set1 = {'a','b','c','d'} 
+set2 = {'e','f','b'}  
+print(set1.difference(set2)) # {'a', 'd', 'c'} 
+print(set2.difference(set1)) # {'e', 'f'} 
+DICTIONARY METHODS: 
+Upto python 3.7 dict was unordered, then they made it ordered. 
+It is ordered based on key, value pair but doesn’t have indexes. 
+Keys(): it returns the list of keys  
+Values(): returns the list of all values in a dictionary 
+Items(): returns the list of pair of tuples of key and values  
+Eg: dict1 = {'coding':'python','database':'Mysql','course':'data science'} 
+print(dict1.keys()) # dict_keys(['coding', 'database', 'course']) 
+print(dict1.values()) # dict_values(['python', 'Mysql', 'data science']) 
+print(dict1.items()) # dict_items([('coding', 'python'), ('database', 'Mysql'), ('course', 'data 
+science')]) 
+get(): it is used to return value of a key without raising an error if the key is not present 
+if the key is not present in dictionary it returns None 
+pop(): used to remove an element from a dictionary and then returns the removed 
+element value. 
+Removed_element = dict1.pop('course') 
+
+--- Page 28 ---
+Print(removed_element) # data science 
+print(dict1) # {'coding': 'python', 'database': 'Mysql'} 
+the following methods are can be sued in multiple datatypes 
+update: set, dictionary 
+count:  
+clear:  
+COMPREHENSIONS: 
+These are used to create collections like lists, set, tuple and dictionary from an existing 
+collection when the logic is simple  
+LIST COMPREHENSIONS: 
+Generating a list from an existing list in simple and easy way. 
+[expression for var in sequence if condition] 
+Execution starts from right to left with loop at first then if condition  
+If condition is optional here. 
+SET COMPREHENSIONS: 
+Used to generate a set from an existing set 
+Syntax: {expression for item in sequence if condition} 
+DICTIONARY COMPREHENSIONS: 
+It is used to generate a dictionary from an existing sequence in a simple and easy way 
+Syntax: {key: value for item in sequence if condition} 
+Eg1: nums = [1,5,3,7,9,12] 
+cubes = {key: key**3 for key in nums} 
+print(cubes) # {1: 1, 5: 125, 3: 27, 7: 343, 9: 729, 12: 1728} 
+--------------------------------------------------------------------------------- 
+eg2: dict1 = 
+{'krishna':98,'karishma':78,'divyansh':56,'shraddha':34,'prakash':28,'sunayna':90} 
+res = {name:('pass' if val>36 else 'fail') for (name, val) in dict1.items()} 
+print(res) 
+LAMBDA FUNCTIONS: 
+
+--- Page 29 ---
+It is a nameless/anonymous one-line functions used for simple operations 
+NOTE: Lambda function can take only one expression 
+Lambda functions return automatically 
+We can’t assign argument inside the function 
+Instead of writing a full fledge function for simple one line expression we can write 
+lambda function to perform the same thing. 
+we use lambda when we don’t want to reuse this function logic 
+Syntax: lambda parameters: expression 
+Eg: print((lambda a, b: a+b) (3,5)) 
+We cannot initialize the parameters in the lambda but we can pass the values to lambda 
+function using default arguments. 
+mul = lambda a=5,b=6: a*b 
+Print(mul()) 
+HIGHER ORDER FUNCTIONS: if a function takes another function as an argument 
+MAP (): it takes two arguments one is function and another is sequence, it applies the 
+given function to each and every element in the sequence. 
+Syntax: map(function, sequence) 
+ 
+Eg: nums= [1,2,3,4,5] 
+# sqFunc = list(map(lambda num: num*num, nums)) 
+# print(sqFunc)  
+-> like in range we type cast to list or tuple (any sequential dt) otherwise map object is 
+generated 
+FILTER (): It also works similar to maps, it takes two arguments: function and sequence, 
+applies the taken function to each and every element in the sequence and return only 
+the elements which satisfies the condition given in the function 
+salaries = [56000,45000,34000,78000,67000] 
+Confunc = lambda sal: sal>50000 
+salFilter = list(filter(Confunc,salaries)) 
+print(salFilter) 
+#-> [56000, 78000, 67000] 
+
+--- Page 30 ---
+salaries = [56000,45000,34000,78000,67000] 
+Confunc = lambda sal: sal>50000 
+salFilter = list(map(Confunc,salaries)) 
+print(salFilter) 
+#-> [True, False, False, True, True] 
+ 
+Using frozenset and walrus op 
+salaries = [56000,45000,34000,78000,67000] 
+Confunc = lambda sal: sal>50000 
+print(salFilter := frozenset(filter(Confunc,salaries))) 
+# frozenset({56000, 67000, 78000}) 
+SORTED (): it arranges elements in a sequence either in asc or desc order 
+Syntax: (seq, key = func, reverse = True) 
+By default, the sequence is sorted in ascending order 
+By reverse = True the seq is printed in descending order. 
+If reverse = False then the sorting is based on ascending order 
+Eg: names = ['mahatma gandhi', 'godse', 'jawaharlal nehru', 'bose'] 
+len_names = lambda name: len(name) 
+sort_names = sorted(names, key = len_names) 
+print(sort_names) 
+REDUCE (): It reduces a seq to one single value based on the operation given in function 
+We cant directly use reduce we need to import it from functools 
+Syn: reduce(function, seq) 
+NOTE: Reduce can only take two values at once that’s why we are only passing two 
+parameters in the function 
+-> we can pass an optional value in reduce function as initializer which acts as initial 
+value for the first parameter passed in the lambda function 
+reduce() takes at most 3 arguments and 2 parametrs: 
+carts = [(567,2),(554,3),(342,2),(123,4),(798,1)] 
+
+--- Page 31 ---
+lamFunc = lambda total,items:total+(items[0]*items[1]) 
+total = reduce(lamFunc,carts,0) 
+print(total) 
+here the 0 beside carts in reduce is given as initializer to total 
+Steps to follow while solving problems: 
+-> HOW MANY INPUTS SHOULD I GIVE 
+-> WHAT ARE THE OPERATIONS THAT SHOULD HAPPEN IN THE PROGRAM 
+-> WHAT IS THE OUTPUT THE PROGRAM SHOULD RETURN  
+ 
+ 
+ 
+RECURSION: 
+It is a function calling itself to solve a smaller version of the same problem. 
+TYPES: 
+-> LINEAR RECURSION: here we are calling the function only once per call 
+Eg: number of digits in a number, sum of digits,.. 
+-> TREE RECURSION: here we are calling a function multiple times with in  
+Eg: fibonacci, all possible binary numbers 
+Any recursion contains two cases: base case and recursive case 
+Base case is the condition which tells the function when to stop 
+Recursive case is the statements which make the code recursive ()  
+#print numbers from 1 to 10: 
+Import time  
+Def counter(num): 
+ 
+If num>10: 
+ 
+ 
+Return 
+ 
+Print(num) 
+ 
+Time.sleep(1) 
+
+--- Page 32 ---
+ 
+Counter(num+1) 
+ 
+Here the time.sleep(sec) takes a time then pauses the program execution for given time 
+limit 
+If the base condition is not specified then the function calls about 1000 times then 
+throws an error: recursion depth exhausted 
+We can change the limit of recursion depth if needed by by importing sys module: 
+Import sys 
+Sys.setrecursionlimit(2000) 
+The above code now sets the recursion limit to 2000 instead of 1000 
+Sys.getrecursionlimit() is used to get the recursion limit count 
+DOUBLE RECURSION:  
+If we call a function multiple times in an iteration it is multiple recursion 
+For each function call, the function is called more than once, inside the function 
+definition 
+Eg: def fib(num): 
+    if num<=1: 
+        return num 
+    return fib(num-1)+fib(num-2) 
+no_of_digits = int(input("enter how many fibo nums u want: ")) 
+ 
+for i in range(no_of_digits): 
+    print(fib(i), end=" ") 
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- Page 33 ---
+def biNumGen(num,result=""): 
+    if num==0: 
+        print(result) 
+        return  
+    biNumGen(num-1,result+'0') 
+    biNumGen(num-1,result+"1") 
+biNumGen(2) 
+ 
+ 
+ 
+ 
+ 
+ 
+TYPES OF MODULES: 
+There are two types of modules- 
+STANDARD MODULE: these modules are installed automatically when python is 
+installed we just need to import them to use 
+Eg: random, math,  
+THIRD PARTY MODULE: we need to install them into our system before using them as 
+they won’t come along with our python installation. 
+Syntax: pip install module_name 
+Pip- python installs packages. 
+Eg: numpy, pandas, sklearn, matplotlib, … 
+CUSTOMIZED/USER DEFINED MODULES: here I create the modules and define the 
+functions in it and execute those functions in other program by importing my created 
+modules. 
+MODULE VS PACKAGE VS LIBRARY: 
+A module is simply a single Python file ending in the .py extension. It contains variables, 
+functions, and classes that relate to a specific task. You create a module every time you 
+save a Python file. 
+ 
+
+--- Page 34 ---
+Concept What it is physically 
+Analogy 
+Example 
+Module A single .py file containing code. 
+A single book 
+chapter. 
+math, datetime, 
+random 
+Package A directory (folder) containing 
+modules and an __init__.py file. 
+A book containing 
+multiple chapters. 
+numpy, pandas 
+Library 
+A collection of related packages 
+and modules meant for broad 
+reuse. 
+A whole shelf of 
+books in a library. 
+matplotlib, 
+requests, scikit-
+learn 
+A package is a directory (folder) that holds multiple modules grouped together. To make 
+Python recognize a folder as a package, it traditionally must contain a file named 
+__init__.py (even if that file is completely empty). Packages can also contain sub-
+packages 
+A library is a broader, less formal term in Python. It describes a collection of related 
+functionality or a suite of packages designed to solve a specific, high-level problem (like 
+data visualization or machine learning). 
+MATH MODULE: 
+Sqrt(): it returns the square root value of the number in float number format 
+Ceil(): rounds up to the above nearest integer 
+Floor(): rounds up to the below nearest integer 
+Factorial(): it returns the factorial of a given number 
+Gcd(num1,num2): returns the greatest common divisor of two numbers 
+Eg: print(math,gcd(45,55))  → 5 
+Lcm(num1,num2): returns the least common multiples of given numbers 
+Radians(): it converts the degrees into radians 
+Usually 90degrees is pi/2 radians and 180degrees is pi radians 
+Pi= gives exact pi value 
+Eg: print(math.pi) → 3.142527682 
+E = gives logartamic value 
+Eg: print(math.e) → 2.74123 
+Pi, e are not functions they are constants so no need of braces 
+
+--- Page 35 ---
+ 
+TIME MODULE: 
+It is used to work with time, timestamps, measuring time between program executions 
+etc,.. 
+Time.sleep(): is used to pause the execution of the program a certain seconds 
+Time.time(): returns the number of seconds passed since jan 1st 1970 to now. 
+Used to calculate how many seconds a program took for execution 
+Time.ctime(): used to convert time stamp into readable format 
+We can pass any time into that function and if nothing is passed it takes current time by 
+default 
+Localtime(): works exactly like ctime() like converting timestamp into readable format 
+we can access individual attributes using .tm_year, tm.mon 
+ 
+Time.strftime(): used to convert time stamp into our own customized format 
+Eg: time.strftime(‘%d-%m-%y’) 
+Time.strftime(‘%H-%M-%S’) 
+SYSTEM MODULE:  
+It is used to control flow of our program by communicating with the python interpretor. 
+In general, we contact with py interpretor when executing so why system module? 
+By using system module we can get extra info and can make our program perform some 
+special tasks by contacting with interpretor. 
+Here special info means whne u want to know the kind of py version u are using u can 
+use sys module 
+Eg: import sys 
+Print(sys.version) 
+Version attribute: provides the py version installed on your computer 
+Attributes are used to know the properties of an object here version is an attribute 
+Platform: returns the platform name on which the py is running 
+Sys.exit(): this function is used to make the py interpreter to leave the current executing 
+program 
+
+--- Page 36 ---
+Eg: print(“program started”) 
+Sys.exit() 
+Print(“program ended”) 
+o/p: program started 
+the line program ended doesn’t executes cause after hitting sys.exit() interpreter is 
+exited and the statements below that line are not going to be executed 
+modules attribute: used to know the modules imported into my current program 
+import time, random 
+print(sys.modules) 
+# going to return all attributes/functions that are present in those imported modules 
+Print(‘time’ in sys.module) 
+#True  
+Stdout: stands for standard output stream  
+works like print used to output something on the screen 
+Import sys 
+Sys.stdout.write(‘hello World!’) 
+#hello World 
+Stderr:  
+Sys.stderr.write(‘alert, a custom error’) 
+Getsizeof(): used to know the object size in terms of bytes 
+Eg: num =345 
+Print(sys.getsizeof(num)) 
+Getrecursionlimit():  used to know the max number of recursion calls possible by py 
+interpreter #1000 
+Setrecursionlimit(): used to changes that limit 
+Eg: sys.setrecursionlimit(2000) 
+Print(sys.getrecusrionlimit()) #2000 
+Attributes: platform, version, modules 
+Functions: exit(), stdout.write(), getsizeof(), getrecursionlimit(), setrecursionlimit() 
+
+--- Page 37 ---
+OS MODULE: 
+Used to communicate with our py program with our operating system 
+Getcwd(): cwd stands for current working directory 
+Is used to know the current directory/folder in which my py program is working   
+Import os 
+Print(os.getcwd()) 
+Mkdir(): make directory is used to create a folder at a specified path 
+When no path is specified then the os creates one in the current dir we are working 
+Chdir(): change directory is used to move from cur folder to specified folder 
+Os.chdir(‘new_dir_name’) 
+Now our cur folder si moved to new_dir_name 
+Remove(): used to remove a file from a specified folder 
+If just file name is given, deletes the file if it exists in the cwd otherwise raises an error 
+Eg: os.remove(‘file_name’) 
+Rmdir(): remove directory is used to delete a directory from a specified path deletes the 
+directory if it exists in the cwd otherwise raises an error 
+ 
+Procedural programming is what we’ve done till now line by line execution 
+OOPS (OBJECT ORIENTED PROGRAMMING SYSTEM): 
+Object is the main entity we write the program with according to the object 
+Here we build programs arounds objects. 
+i.e, we write the program based on the type of objects we want to create and  
+the entire program is controlled using objects 
+ 
