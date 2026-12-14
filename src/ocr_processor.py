@@ -138,3 +138,4 @@ if __name__ == "__main__":
 
         for image in result["image_paths"]:
             print("Image:", image)
+

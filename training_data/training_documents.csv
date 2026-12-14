@@ -1,0 +1,18 @@
+
+text,label
+"Invoice number subtotal GST grand total amount due payment terms","invoice"
+"Tax invoice customer details billing address total amount","invoice"
+"Invoice date purchase order number unit price tax total","invoice"
+"Supplier invoice GST registration amount payable","invoice"
+"Receipt payment received transaction ID amount paid","receipt"
+"Payment receipt transaction number card payment successful","receipt"
+"Cash receipt purchase date items total paid","receipt"
+"Receipt from merchant payment method balance","receipt"
+"Agreement between parties terms and conditions obligations","contract"
+"Legal agreement effective date parties responsibilities","contract"
+"Contract clauses termination conditions signatures","contract"
+"Service agreement scope duration confidentiality","contract"
+"Annual report financial performance analysis findings","report"
+"Research report introduction methodology results conclusion","report"
+"Business report executive summary recommendations analysis","report"
+"Project report objectives implementation outcomes","report"
