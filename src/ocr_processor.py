@@ -3,17 +3,13 @@ import pymupdf
 import cv2
 import numpy as np
 import os
+import pytesseract
 
 
 def preprocess_image(image):
-
-    # 1. Convert BGR image to grayscale
     gray = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)
-
-    # 2. Reduce noise
     blurred = cv2.GaussianBlur(gray, (5, 5), 0)
 
-    # 3. Apply adaptive thresholding
     processed = cv2.adaptiveThreshold(
         blurred,
         255,
@@ -29,57 +25,42 @@ def preprocess_image(image):
 def process_pdf(pdf_path):
 
     if not os.path.exists(pdf_path):
-        print("PDF file not found!")
-        return None
+        raise FileNotFoundError(f"PDF not found: {pdf_path}")
 
-    # Create output folder using the PDF filename
     pdf_name = os.path.splitext(os.path.basename(pdf_path))[0]
 
     output_folder = os.path.join("output", pdf_name)
-    image_folder = os.path.join(output_folder, "processed_images")
-
-    os.makedirs(image_folder, exist_ok=True)
+    os.makedirs(output_folder, exist_ok=True)
 
     text_output_path = os.path.join(
         output_folder, "extracted_text.txt"
     )
 
-    image_paths = []
+    all_text = []
 
     try:
-
         with pymupdf.open(pdf_path) as pdf:
 
-            total_pages = pdf.page_count
+            print("Total pages:", pdf.page_count)
 
-            print("Total pages:", total_pages)
+            for page_number, page in enumerate(pdf, start=1):
 
-            with open(text_output_path, "w", encoding="utf-8") as text_file:
+                print(f"\nProcessing page {page_number}...")
 
-                for page_number, page in enumerate(pdf, start=1):
+                # First try native PDF text extraction
+                extracted_text = page.get_text("text").strip()
 
-                    print(f"\nProcessing page {page_number}...")
+                if extracted_text:
+                    print("Native text found.")
 
-                    # PHASE 1: Extract embedded/selectable text
-                    extracted_text = page.get_text("text")
+                else:
+                    print("No native text. Running OCR...")
 
-                    if extracted_text.strip():
-                        print("Native text found")
-                    else:
-                        print("No native text found")
-
-                    text_file.write(
-                        f"\n--- Page {page_number} ---\n"
-                    )
-                    text_file.write(extracted_text)
-
-                    # PHASE 2: Render the entire PDF page as an image
                     pixmap = page.get_pixmap(
-                        dpi=200,
+                        dpi=300,
                         alpha=False
                     )
 
-                    # Convert rendered image bytes into an OpenCV image
                     image_bytes = pixmap.tobytes("png")
 
                     image_array = np.frombuffer(
@@ -91,37 +72,36 @@ def process_pdf(pdf_path):
                     )
 
                     if image is None:
-                        print("Could not render page as an image")
+                        print("Could not render page.")
                         continue
 
-                    # Preprocess the page image
                     processed_image = preprocess_image(image)
 
-                    # Save using a unique page number
-                    image_name = f"page_{page_number:03d}.png"
+                    extracted_text = pytesseract.image_to_string(
+                        processed_image
+                    ).strip()
 
-                    image_path = os.path.join(
-                        image_folder, image_name
-                    )
+                all_text.append(
+                    f"\n--- Page {page_number} ---\n{extracted_text}"
+                )
 
-                    cv2.imwrite(image_path, processed_image)
+        full_text = "\n".join(all_text)
 
-                    image_paths.append(image_path)
-
-                    print("Processed image saved:", image_path)
+        with open(text_output_path, "w", encoding="utf-8") as file:
+            file.write(full_text)
 
         print("\nPDF processing completed!")
-        print("Extracted text:", text_output_path)
-        print("Processed images:", len(image_paths))
+        print("Extracted characters:", len(full_text))
 
         return {
+            "text": full_text,
             "text_path": text_output_path,
-            "image_paths": image_paths
+            "image_paths": []
         }
 
     except Exception as e:
         print("Error processing PDF:", e)
-        return None
+        raise
 
 
 if __name__ == "__main__":
@@ -130,12 +110,5 @@ if __name__ == "__main__":
 
     result = process_pdf(pdf_path)
 
-    if result is not None:
-
-        print("\nFiles ready for the next phase:")
-
-        print("Text file:", result["text_path"])
-
-        for image in result["image_paths"]:
-            print("Image:", image)
-
+    print("\nExtracted text preview:")
+    print(result["text"][:1000])
